@@ -1,0 +1,29 @@
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;color:#14213d}
+#map{position:absolute;inset:0}
+#panel{position:absolute;z-index:1001;top:12px;left:12px;width:340px;max-height:calc(100% - 24px);overflow:auto;background:#fff;border-radius:10px;box-shadow:0 2px 14px #14213d40;padding:14px}
+h1{margin:0 0 6px;font-size:20px;letter-spacing:-.01em}
+.muted{color:#5b6478;font-size:12.5px;margin:6px 0}
+button,select,input{font:inherit;padding:7px 9px;border:1px solid #c5cad6;border-radius:6px;background:#fff;color:inherit}
+button{cursor:pointer}
+button.primary{background:#14213d;color:#fff;border-color:#14213d;width:100%;margin-top:8px;padding:10px;font-weight:600}
+.row{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+label{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:6px 0}
+label input,label select{width:150px}
+#status{margin:8px 0;font-weight:600}
+.card{border:1.5px solid #dfe3ec;border-radius:8px;padding:8px 10px;margin:6px 0;cursor:pointer}
+.card.sel{border-color:#1f8a5b;background:#eef8f3}
+.tag{font-weight:700}
+.tag.safe{color:#1f8a5b}.tag.fast{color:#2563eb}
+hr{border:0;border-top:1px solid #e3e6ee;margin:12px 0}
+#alert{position:fixed;z-index:3000;top:12px;left:50%;transform:translateX(-50%);background:#c62828;color:#fff;padding:12px 16px;border-radius:10px;box-shadow:0 4px 20px #0006;max-width:92vw;text-align:center}
+#alert a,#alert button{display:inline-block;margin:8px 4px 0;padding:7px 12px;border-radius:6px;background:#fff;color:#c62828;font-weight:700;text-decoration:none;border:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chips button{padding:5px 9px;font-size:12.5px}
+.card button{padding:4px 8px;font-size:12px;margin:6px 6px 0 0}
+button.on{background:#c2410c;color:#fff;border-color:#c2410c}
+h3{margin:0;font-size:14px}
+[hidden]{display:none!important}
+.watch #main{display:none}
+body:not(.watch) #wview{display:none}
+@media(max-width:640px){#panel{left:0;right:0;top:auto;bottom:0;width:auto;max-height:55%;border-radius:10px 10px 0 0}}

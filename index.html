@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SafeWalk</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="map"></div>
+<div id="alert" hidden><div id="areason"></div><div id="amsg" style="font-size:12px;opacity:.9;margin-top:6px"></div><a id="sms" href="#">Text</a><a id="wa" href="#" target="_blank" rel="noopener">WhatsApp</a><button id="copy">Copy message</button><button id="aok">I'm OK</button></div>
+<div id="panel">
+  <h1>SafeWalk</h1>
+  <div id="wview"><b>Friend view</b><p id="wstat">Waiting for a trip to start…</p></div>
+  <div id="main">
+    <p class="muted">Click the map to set your start, then your destination. Drag the pins to adjust.</p>
+    <div class="row">
+      <button id="demo">Demo route</button>
+      <button id="loc">Use my location</button>
+      <button id="reset">Reset</button>
+    </div>
+    <div id="status">Pick a start point.</div>
+    <div id="cards"></div>
+    <hr>
+    <h3>Find nearby</h3>
+    <div class="chips" id="chips"></div>
+    <div id="nearby" class="muted">Pick something to look for. Results are within 1.5 km.</div>
+    <hr>
+    <h3>Community hazards</h3>
+    <div class="row"><select id="hztype"><option>Broken or missing light</option><option>Felt unsafe here</option><option>Blocked or unsafe path</option><option>Harassment reported</option></select><button id="hz">Report a hazard</button></div>
+    <p class="muted" id="hzmsg"></p>
+    <hr>
+    <label>Mode <select id="mode"><option value="sim">Simulation</option><option value="live">Live GPS</option></select></label>
+    <label>Simulate <select id="scen"><option value="normal">Normal walk</option><option value="stall">User stops moving</option><option value="detour">User leaves route</option></select></label>
+    <label>Alert if still (sec) <input id="stall" type="number" min="5" value="15"></label>
+    <label>Contact phone <input id="phone" placeholder="+1 413…"></label>
+    <button id="start" class="primary">Start trip</button>
+    <div class="row"><button id="stop" hidden>End trip</button><button id="friend">Open friend view</button></div>
+    <p class="muted">Scores are a proxy built from mapped street lights, open businesses, emergency phones, and lit paths. They suggest safer-leaning routes, not guarantees.</p>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
