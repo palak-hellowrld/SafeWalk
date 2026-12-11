@@ -7,7 +7,7 @@ Walking home alone at night is something many women plan their whole evening aro
 
 Built in a 1-hour hackathon.
 
-Live demo: https://palak-hellowrld.github.io/safewalk/
+Live demo: [https://palak-hellowrld.github.io/safewalk/](https://palak-hellowrld.github.io/SafeWalk/)
 
 Features
 Safer route finder. Pick a start and destination. SafeWalk finds several walking routes and scores each from 0 to 100 using nearby street lights, lit paths, open businesses, and emergency phones. It shows the fastest and safest routes side by side.
